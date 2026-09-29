@@ -99,6 +99,7 @@ Read this group before trusting any reported detection number, including your ow
 - [Design conclusions](docs/design-conclusions.md) — five positions the literature supports: normalization as evidence preservation, the stream as system of record, polyglot storage, detection as evidence fusion, reversible alert reduction.
 - [Datasets and evaluation](docs/datasets-and-evaluation.md) — dataset categories classified by telemetry fidelity, what each is missing, and what a credible evaluation must add.
 - [Reading path](docs/reading-path.md) — an ordered sequence through the papers above, with what each one is for.
+- [Student projects guide](docs/student-projects-guide.md) — the must-do bare-minimum SOC lab, advanced project ideas, Jev-based project ideas, lab resource requirements, and how to use free cloud credits.
 
 ## How to read a systems paper in this field
 
